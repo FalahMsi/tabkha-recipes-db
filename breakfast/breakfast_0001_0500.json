@@ -1,0 +1,31 @@
+[
+  {
+    "id": "breakfast_001",
+    "title_en": "Foul Medames",
+    "category": "breakfast",
+    "cuisine": "egyptian",
+    "ingredients": [
+      { "item": "fava_beans", "amount": 400, "unit": "g", "optional": false },
+      { "item": "garlic", "amount": 3, "unit": "clove", "optional": false },
+      { "item": "lemon_juice", "amount": 3, "unit": "tbsp", "optional": false },
+      { "item": "olive_oil", "amount": 3, "unit": "tbsp", "optional": false },
+      { "item": "cumin", "amount": 1, "unit": "tsp", "optional": false },
+      { "item": "salt", "amount": 0.5, "unit": "tsp", "optional": false },
+      { "item": "parsley", "amount": 30, "unit": "g", "optional": true },
+      { "item": "tomato", "amount": 1, "unit": "piece", "optional": true },
+      { "item": "chili_pepper", "amount": 1, "unit": "piece", "optional": true }
+    ],
+    "steps": [
+      { "order": 1, "action": "cook", "text_en": "Heat fava beans in a pot with a little of their liquid over medium heat.", "refs": ["fava_beans"] },
+      { "order": 2, "action": "mash", "text_en": "Mash some beans with a fork, leaving some whole for texture.", "refs": ["fava_beans"] },
+      { "order": 3, "action": "add", "text_en": "Add minced garlic, cumin, salt, lemon juice, and olive oil. Stir well.", "refs": ["garlic", "cumin", "salt", "lemon_juice", "olive_oil"] },
+      { "order": 4, "action": "serve", "text_en": "Serve in a bowl topped with diced tomatoes, chopped parsley, extra olive oil, and sliced chili.", "refs": ["tomato", "parsley", "chili_pepper"] }
+    ],
+    "nutrition": { "calories": 280, "protein": 16, "carbs": 35, "fat": 10 },
+    "prep_time": 5,
+    "cook_time": 10,
+    "difficulty": "easy",
+    "servings": 4,
+    "tags": ["traditional", "vegetarian", "protein", "quick"]
+  }
+]

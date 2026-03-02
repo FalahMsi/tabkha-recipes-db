@@ -1,0 +1,66 @@
+[
+  {
+    "id": "salad_001",
+    "title_en": "Fattoush",
+    "category": "salad",
+    "cuisine": "shami",
+    "ingredients": [
+      { "item": "lettuce", "amount": 1, "unit": "piece", "optional": false },
+      { "item": "tomato", "amount": 3, "unit": "piece", "optional": false },
+      { "item": "cucumber", "amount": 2, "unit": "piece", "optional": false },
+      { "item": "radish", "amount": 5, "unit": "piece", "optional": false },
+      { "item": "green_onion", "amount": 3, "unit": "piece", "optional": false },
+      { "item": "mint_fresh", "amount": 30, "unit": "g", "optional": false },
+      { "item": "parsley", "amount": 30, "unit": "g", "optional": false },
+      { "item": "pita_bread", "amount": 2, "unit": "piece", "optional": false },
+      { "item": "sumac", "amount": 2, "unit": "tbsp", "optional": false },
+      { "item": "olive_oil", "amount": 4, "unit": "tbsp", "optional": false },
+      { "item": "lemon_juice", "amount": 3, "unit": "tbsp", "optional": false },
+      { "item": "pomegranate_molasses", "amount": 1, "unit": "tbsp", "optional": true },
+      { "item": "salt", "amount": 0.5, "unit": "tsp", "optional": false }
+    ],
+    "steps": [
+      { "order": 1, "action": "fry", "text_en": "Cut pita bread into small squares and fry until crispy. Set aside.", "refs": ["pita_bread"] },
+      { "order": 2, "action": "chop", "text_en": "Chop lettuce, dice tomatoes and cucumbers, slice radishes and green onions.", "refs": ["lettuce", "tomato", "cucumber", "radish", "green_onion"] },
+      { "order": 3, "action": "mix", "text_en": "Combine all chopped vegetables with fresh mint and parsley in a large bowl.", "refs": ["mint_fresh", "parsley"] },
+      { "order": 4, "action": "mix", "text_en": "Whisk olive oil, lemon juice, sumac, pomegranate molasses, and salt for the dressing.", "refs": ["olive_oil", "lemon_juice", "sumac", "pomegranate_molasses", "salt"] },
+      { "order": 5, "action": "toss", "text_en": "Pour dressing over salad and toss. Add crispy pita just before serving.", "refs": ["pita_bread"] }
+    ],
+    "nutrition": { "calories": 220, "protein": 5, "carbs": 25, "fat": 12 },
+    "prep_time": 15,
+    "cook_time": 5,
+    "difficulty": "easy",
+    "servings": 4,
+    "tags": ["fresh", "healthy", "quick"]
+  },
+  {
+    "id": "salad_002",
+    "title_en": "Tabbouleh",
+    "category": "salad",
+    "cuisine": "shami",
+    "ingredients": [
+      { "item": "parsley", "amount": 200, "unit": "g", "optional": false },
+      { "item": "mint_fresh", "amount": 50, "unit": "g", "optional": false },
+      { "item": "bulgur", "amount": 50, "unit": "g", "optional": false },
+      { "item": "tomato", "amount": 3, "unit": "piece", "optional": false },
+      { "item": "green_onion", "amount": 3, "unit": "piece", "optional": false },
+      { "item": "lemon_juice", "amount": 4, "unit": "tbsp", "optional": false },
+      { "item": "olive_oil", "amount": 4, "unit": "tbsp", "optional": false },
+      { "item": "salt", "amount": 0.5, "unit": "tsp", "optional": false },
+      { "item": "allspice", "amount": 0.25, "unit": "tsp", "optional": true }
+    ],
+    "steps": [
+      { "order": 1, "action": "soak", "text_en": "Soak bulgur in warm water for 15 minutes. Drain and squeeze dry.", "timer_minutes": 15, "refs": ["bulgur"] },
+      { "order": 2, "action": "chop", "text_en": "Finely chop parsley and mint. Dice tomatoes small. Slice green onions.", "refs": ["parsley", "mint_fresh", "tomato", "green_onion"] },
+      { "order": 3, "action": "mix", "text_en": "Combine all chopped ingredients with bulgur in a bowl.", "refs": ["bulgur"] },
+      { "order": 4, "action": "dress", "text_en": "Add lemon juice, olive oil, salt, and allspice. Toss gently.", "refs": ["lemon_juice", "olive_oil", "salt", "allspice"] },
+      { "order": 5, "action": "serve", "text_en": "Serve on a plate lined with lettuce leaves.", "refs": [] }
+    ],
+    "nutrition": { "calories": 150, "protein": 4, "carbs": 18, "fat": 8 },
+    "prep_time": 25,
+    "cook_time": 0,
+    "difficulty": "easy",
+    "servings": 4,
+    "tags": ["fresh", "healthy", "vegetarian"]
+  }
+]

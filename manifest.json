@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-03-02",
+  "total_recipes": 10,
+  "categories": {
+    "main": { "count": 4, "files": ["main/main_0001_0500.json"] },
+    "salad": { "count": 2, "files": ["salad/salad_0001_0500.json"] },
+    "dessert": { "count": 2, "files": ["dessert/dessert_0001_0500.json"] },
+    "soup": { "count": 1, "files": ["soup/soup_0001_0500.json"] },
+    "breakfast": { "count": 1, "files": ["breakfast/breakfast_0001_0500.json"] }
+  },
+  "schema_version": "1.0",
+  "min_app_version": "1.0.0"
+}

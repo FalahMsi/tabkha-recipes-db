@@ -1,0 +1,33 @@
+[
+  {
+    "id": "soup_001",
+    "title_en": "Lentil Soup",
+    "category": "soup",
+    "cuisine": "shami",
+    "ingredients": [
+      { "item": "red_lentils", "amount": 250, "unit": "g", "optional": false },
+      { "item": "onion", "amount": 1, "unit": "piece", "optional": false },
+      { "item": "carrot", "amount": 2, "unit": "piece", "optional": false },
+      { "item": "potato", "amount": 1, "unit": "piece", "optional": false },
+      { "item": "garlic", "amount": 3, "unit": "clove", "optional": false },
+      { "item": "cumin", "amount": 1, "unit": "tsp", "optional": false },
+      { "item": "lemon_juice", "amount": 2, "unit": "tbsp", "optional": false },
+      { "item": "olive_oil", "amount": 2, "unit": "tbsp", "optional": false },
+      { "item": "salt", "amount": 1, "unit": "tsp", "optional": false },
+      { "item": "black_pepper", "amount": 0.5, "unit": "tsp", "optional": false }
+    ],
+    "steps": [
+      { "order": 1, "action": "saute", "text_en": "Heat olive oil and saute diced onion and garlic until softened.", "refs": ["olive_oil", "onion", "garlic"] },
+      { "order": 2, "action": "add", "text_en": "Add diced carrots, potato, lentils, cumin, salt, and pepper. Cover with water.", "refs": ["carrot", "potato", "red_lentils", "cumin", "salt", "black_pepper"] },
+      { "order": 3, "action": "boil", "text_en": "Bring to a boil then reduce heat. Simmer for 25-30 minutes until lentils are soft.", "timer_minutes": 30, "refs": ["red_lentils"] },
+      { "order": 4, "action": "blend", "text_en": "Blend soup until smooth using an immersion blender.", "refs": [] },
+      { "order": 5, "action": "serve", "text_en": "Serve hot with a squeeze of lemon juice and a drizzle of olive oil.", "refs": ["lemon_juice", "olive_oil"] }
+    ],
+    "nutrition": { "calories": 220, "protein": 14, "carbs": 35, "fat": 4 },
+    "prep_time": 10,
+    "cook_time": 35,
+    "difficulty": "easy",
+    "servings": 4,
+    "tags": ["healthy", "vegetarian", "quick", "ramadan"]
+  }
+]

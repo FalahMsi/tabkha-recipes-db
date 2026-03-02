@@ -1,0 +1,62 @@
+[
+  {
+    "id": "dessert_001",
+    "title_en": "Kunafa",
+    "category": "dessert",
+    "cuisine": "shami",
+    "ingredients": [
+      { "item": "kunafa_dough", "amount": 500, "unit": "g", "optional": false },
+      { "item": "mozzarella_cheese", "amount": 400, "unit": "g", "optional": false },
+      { "item": "butter", "amount": 200, "unit": "g", "optional": false },
+      { "item": "sugar", "amount": 300, "unit": "g", "optional": false },
+      { "item": "water", "amount": 200, "unit": "ml", "optional": false },
+      { "item": "lemon_juice", "amount": 1, "unit": "tbsp", "optional": false },
+      { "item": "rose_water", "amount": 1, "unit": "tbsp", "optional": true },
+      { "item": "pistachio", "amount": 50, "unit": "g", "optional": true }
+    ],
+    "steps": [
+      { "order": 1, "action": "prepare", "text_en": "Make sugar syrup: boil sugar and water, add lemon juice, simmer 10 minutes. Add rose water. Cool.", "timer_minutes": 10, "refs": ["sugar", "water", "lemon_juice", "rose_water"] },
+      { "order": 2, "action": "mix", "text_en": "Shred kunafa dough finely. Mix with melted butter until evenly coated.", "refs": ["kunafa_dough", "butter"] },
+      { "order": 3, "action": "layer", "text_en": "Press half the dough into a round baking pan. Add shredded mozzarella. Top with remaining dough and press firmly.", "refs": ["kunafa_dough", "mozzarella_cheese"] },
+      { "order": 4, "action": "bake", "text_en": "Bake at 180C (350F) for 30-35 minutes until golden and crispy.", "timer_minutes": 35, "refs": [] },
+      { "order": 5, "action": "serve", "text_en": "Flip onto a plate. Pour cold syrup over hot kunafa. Garnish with crushed pistachios.", "refs": ["pistachio"] }
+    ],
+    "nutrition": { "calories": 480, "protein": 12, "carbs": 55, "fat": 25 },
+    "prep_time": 20,
+    "cook_time": 35,
+    "difficulty": "medium",
+    "servings": 8,
+    "tags": ["traditional", "sweet", "cheese"]
+  },
+  {
+    "id": "dessert_002",
+    "title_en": "Luqaimat",
+    "category": "dessert",
+    "cuisine": "khaleeji",
+    "ingredients": [
+      { "item": "flour", "amount": 250, "unit": "g", "optional": false },
+      { "item": "yeast", "amount": 7, "unit": "g", "optional": false },
+      { "item": "sugar", "amount": 2, "unit": "tbsp", "optional": false },
+      { "item": "milk", "amount": 150, "unit": "ml", "optional": false },
+      { "item": "water", "amount": 100, "unit": "ml", "optional": false },
+      { "item": "cardamom_ground", "amount": 0.5, "unit": "tsp", "optional": false },
+      { "item": "saffron", "amount": 0.25, "unit": "tsp", "optional": true },
+      { "item": "vegetable_oil", "amount": 500, "unit": "ml", "optional": false },
+      { "item": "date_syrup", "amount": 100, "unit": "ml", "optional": false },
+      { "item": "sesame_seeds", "amount": 2, "unit": "tbsp", "optional": true }
+    ],
+    "steps": [
+      { "order": 1, "action": "mix", "text_en": "Mix flour, sugar, yeast, cardamom, and saffron. Add warm milk and water. Mix until smooth batter forms.", "refs": ["flour", "sugar", "yeast", "cardamom_ground", "saffron", "milk", "water"] },
+      { "order": 2, "action": "rest", "text_en": "Cover batter and let rise in a warm place for 1 hour until doubled.", "timer_minutes": 60, "refs": [] },
+      { "order": 3, "action": "fry", "text_en": "Heat oil to 180C. Drop small spoonfuls of batter into oil. Fry until golden brown, about 3-4 minutes.", "timer_minutes": 4, "refs": ["vegetable_oil"] },
+      { "order": 4, "action": "drain", "text_en": "Remove with slotted spoon and drain on paper towels.", "refs": [] },
+      { "order": 5, "action": "serve", "text_en": "Drizzle with date syrup and sprinkle with sesame seeds. Serve warm.", "refs": ["date_syrup", "sesame_seeds"] }
+    ],
+    "nutrition": { "calories": 280, "protein": 5, "carbs": 40, "fat": 12 },
+    "prep_time": 70,
+    "cook_time": 15,
+    "difficulty": "easy",
+    "servings": 6,
+    "tags": ["traditional", "fried", "sweet", "ramadan"]
+  }
+]
